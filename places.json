@@ -1,0 +1,827 @@
+{
+ "city": "الجوف",
+ "updated": "2026-12-31",
+ "source": "https://jawf.naifalduraywish.com/",
+ "language": "ar",
+ "places": [
+  {
+   "id": "marid",
+   "name": "قلعة مارد",
+   "area": "حي الدرع، دومة الجندل",
+   "about": "القلعة اللي غلبت زنوبيا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%84%D8%B9%D8%A9%20%D9%85%D8%A7%D8%B1%D8%AF%20%D8%AF%D9%88%D9%85%D8%A9%20%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%84",
+   "page": "https://jawf.naifalduraywish.com/marid-castle.html",
+   "note": "كتبت سبق في 13 مايو 2026 أن الأفواج السياحية ما زالت تزورها مع مرشدين، وأن المطعم التراثي والمقاهي حولها أغلقت. القلعة ضمن مواقع الجوف التي أُعلن رسميًا فتحها للزوار في مايو 2022. لم نجد ساعات لعام 2026، وكاتب في عكاظ طالب في يونيو 2026 بترميم عاجل لها ولأسوارها."
+  },
+  {
+   "id": "omar-mosque",
+   "name": "مسجد عمر بن الخطاب",
+   "area": "جنوب حي الدرع، ملاصق لقلعة مارد",
+   "about": "مئذنة تضيق كلما ارتفعت",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%B9%D9%85%D8%B1%20%D8%A8%D9%86%20%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8%20%D8%AF%D9%88%D9%85%D8%A9%20%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%84",
+   "page": "https://jawf.naifalduraywish.com/old-dumat.html",
+   "note": "ضمن مواقع الجوف التي أُعلن رسميًا فتحها للزوار في مايو 2022. والمنطقة حوله لا تزال تُزار حسب سبق في مايو 2026. لم نجد ساعات حديثة."
+  },
+  {
+   "id": "dir",
+   "name": "حي الدرع",
+   "area": "وسط دومة الجندل القديمة",
+   "about": "حي بُني فوق أحياء",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%20%D8%AF%D9%88%D9%85%D8%A9%20%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%84",
+   "page": "https://jawf.naifalduraywish.com/old-dumat.html",
+   "note": "تمشي فيه ضمن زيارة القلعة والمسجد. وصفته سبق في مايو 2026 ضمن المواقع القائمة، ولا ساعات معلنة."
+  },
+  {
+   "id": "zaabal",
+   "name": "قلعة زعبل",
+   "area": "شمال سكاكا، فوق حي الضلع",
+   "about": "قلعة بلا بئر فوق أشهر بئر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%84%D8%B9%D8%A9%20%D8%B2%D8%B9%D8%A8%D9%84%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/zaabal-castle.html",
+   "note": "ذكرت عرب نيوز في 7 ديسمبر 2026 أن هيئة التراث رممت القلعة وبئر سيسرا وركبت لوحات. والقلعة ضمن مواقع الجوف التي أُعلن رسميًا فتحها للزوار في مايو 2022. لم نجد ساعات معلنة لعام 2026، والأدلة السياحية تقول إن الزيارة في النهار."
+  },
+  {
+   "id": "rajajil",
+   "name": "أعمدة الرجاجيل",
+   "area": "قرب قارا، جنوب سكاكا",
+   "about": "واقفة من 6,000 سنة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D8%B9%D9%85%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%AC%D9%8A%D9%84%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/rajajil.html",
+   "note": "الموقع مسيّج، ومركز زواره ضمن مواقع الجوف التي أُعلن رسميًا فتحها للزوار في مايو 2022. زائر كتب عنه في 2024 أن الموظفين يبدأون 12 الظهر وأنهم شرحوا له الموقع. لم نجد ساعات رسمية لعام 2026."
+  },
+  {
+   "id": "sisra",
+   "name": "بئر سيسرا",
+   "area": "أسفل قلعة زعبل بنحو 200 متر، سكاكا",
+   "about": "بئر تنزل لها بدرج",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%A6%D8%B1%20%D8%B3%D9%8A%D8%B3%D8%B1%D8%A7%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/zaabal-castle.html",
+   "note": "ضمن المواقع التي رممتها هيئة التراث حول زعبل حسب عرب نيوز في ديسمبر 2026. لا ساعات معلنة، ولم نتأكد هل النزول إلى الداخل مسموح."
+  },
+  {
+   "id": "kaf",
+   "name": "قصر كاف",
+   "area": "قرية كاف، نحو 12 كيلومترًا شمال القريات",
+   "about": "كان حكم القريات يطلع من هنا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D9%83%D8%A7%D9%81%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A7%D8%AA",
+   "page": "https://jawf.naifalduraywish.com/kaf-palace.html",
+   "note": "القصر مرمم، وضمن مواقع الجوف التي أُعلن رسميًا فتحها للزوار في مايو 2022. لم نجد ساعات لعام 2026، وقد تشوفه من الخارج فقط."
+  },
+  {
+   "id": "buhayra",
+   "name": "بحيرة دومة الجندل",
+   "area": "بين الكثبان، دومة الجندل",
+   "about": "بحيرة صنعها ري المزارع",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9%20%D8%AF%D9%88%D9%85%D8%A9%20%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%84",
+   "page": "https://jawf.naifalduraywish.com/dumat-lake.html",
+   "note": "مفتوحة للمشاهدة، لكن الخدمات ضعيفة. عكاظ في 21 يوليو 2026 نقلت شكوى الأهالي من إهمالها، وسبق في 13 مايو 2026 كتبت أن البلدية أوقفت خدماتها بعد انتقال المشروع لشركة."
+  },
+  {
+   "id": "saidi",
+   "name": "قلعة الصعيدي",
+   "area": "جبل الصعيدي، شمال قرية كاف",
+   "about": "حصن أسود يحرس الطريق",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%84%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B5%D8%B9%D9%8A%D8%AF%D9%8A%20%D9%83%D8%A7%D9%81%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A7%D8%AA",
+   "page": "https://jawf.naifalduraywish.com/kaf-palace.html",
+   "note": "أزالت هيئة المحمية وهيئة التراث 8 تشوهات بصرية من الموقع حسب سبق في 24 نوفمبر 2026. موقع مكشوف بدون ساعات معلنة."
+  },
+  {
+   "id": "jamal",
+   "name": "موقع الجمل",
+   "area": "شرق سكاكا",
+   "about": "جمال بالحجم الطبيعي",
+   "map": null,
+   "page": "https://jawf.naifalduraywish.com/camel-site.html",
+   "note": "لم نجد صفحة رسمية حديثة تعلن فتحه للزوار أو ساعاته. تواصل مع هيئة التراث قبل ما تقصده."
+  },
+  {
+   "id": "dhala",
+   "name": "حي الضلع",
+   "area": "على سفح قلعة زعبل، سكاكا",
+   "about": "سكاكا قبل الشوارع الواسعة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%8A%20%D8%A7%D9%84%D8%B6%D9%84%D8%B9%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/zaabal-castle.html",
+   "note": "حي مفتوح من الخارج. هيئة التراث تعمل فيه على دراسة المباني وتركيب اللوحات حسب عرب نيوز في 7 ديسمبر 2026."
+  },
+  {
+   "id": "busayta",
+   "name": "بسيطاء",
+   "area": "37 كيلومترًا جنوب غرب طبرجل",
+   "about": "أرض بلا جبل ولا صخرة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%B3%D9%8A%D8%B7%D8%A7%20%D8%B7%D8%A8%D8%B1%D8%AC%D9%84",
+   "page": "https://jawf.naifalduraywish.com/busayta.html",
+   "note": "مزارع شركات خاصة، ولم نجد لها برنامج زيارة معلنًا. تمر بينها على الطريق ولا تدخلها بدون إذن."
+  },
+  {
+   "id": "milh",
+   "name": "ملاحات القريات",
+   "area": "كاف وإثرة وعين الحواس، القريات",
+   "about": "ليش اسمها قريات الملح",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A7%D9%81%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A7%D8%AA",
+   "page": "https://jawf.naifalduraywish.com/qurayyat-salt.html",
+   "note": "الملاحات القديمة أرض مفتوحة بدون خدمات. المهرجان أقيم من 29 أكتوبر 2025 إلى 9 نوفمبر 2025 تقريبًا في المركز الحضاري بالقريات، ولم نجد خبرًا عن نسخة ثانية."
+  },
+  {
+   "id": "hadithah",
+   "name": "مسجد الحديثة وقصرها",
+   "area": "الحديثة، 26 كيلومترًا عن القريات",
+   "about": "أول صلاة للقادم من الشام",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A7%D8%AA",
+   "page": "https://jawf.naifalduraywish.com/kaf-palace.html",
+   "note": "المسجد تقام فيه الصلاة. القصر يُشاهد من الخارج، ولم نجد له ساعات."
+  },
+  {
+   "id": "ghurays",
+   "name": "غريس مبارك",
+   "area": "سكاكا",
+   "about": "حياة المزارعين تشوفها بعينك",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%BA%D8%B1%D9%8A%D8%B3%20%D9%85%D8%A8%D8%A7%D8%B1%D9%83%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/kids.html",
+   "note": "يستقبل الزوار والوفود حسب تقرير واس المنشور في 25 يونيو 2026. الساعات والأسعار غير معلنة في المصدر."
+  },
+  {
+   "id": "jabal-hisan",
+   "name": "مسار جبل الحصان",
+   "area": "محمية الملك سلمان، منطقة الجوف",
+   "about": "مسار عمره أسابيع",
+   "map": null,
+   "page": "https://jawf.naifalduraywish.com/royal-reserve.html",
+   "note": "بالتسجيل المسبق في منصة هيئة تطوير محمية الملك سلمان."
+  },
+  {
+   "id": "qara-park",
+   "name": "متنزه القرعا",
+   "area": "مرتفع غرب سكاكا",
+   "about": "قهوة فوق المدينة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D9%86%D8%B2%D9%87%20%D8%A7%D9%84%D9%82%D8%B1%D8%B9%D8%A7%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/zaabal-castle.html",
+   "note": "متنزه عام مفتوح، وأوقات المقاهي تختلف. وصفه من تقرير نشرته صحيفة اليوم في 30 أكتوبر 2024."
+  },
+  {
+   "id": "dar-uloom",
+   "name": "دار العلوم",
+   "area": "سكاكا، مقر مركز عبدالرحمن السديري الثقافي",
+   "about": "مكتبة عمرها من 1963",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D9%85%D8%B1%D9%83%D8%B2%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20%D8%A7%D9%84%D8%B3%D8%AF%D9%8A%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D9%8A%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/kids.html",
+   "note": "من الأحد إلى الخميس، 8 صباحًا إلى 1 ظهرًا و5 إلى 8 مساءً، وتقفل في الإجازات الرسمية والأعياد (موقع المركز، قرأناه في 31 ديسمبر 2026)."
+  },
+  {
+   "id": "mathaf-jawf",
+   "name": "متحف الجوف",
+   "area": "جنب حي الدرع، دومة الجندل",
+   "about": "قصة المنطقة من أول حجر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D8%AC%D9%88%D9%81%20%D8%AF%D9%88%D9%85%D8%A9%20%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%84",
+   "page": "https://jawf.naifalduraywish.com/old-dumat.html",
+   "note": "لم نجد ساعات معلنة لعام 2026 ولا تأكيدًا أنه يستقبل الزوار اليوم. تأكد من هيئة المتاحف قبل المشوار."
+  },
+  {
+   "id": "sur",
+   "name": "سور دومة الجندل",
+   "area": "غرب دومة الجندل بنحو 3 كيلومترات",
+   "about": "سور حول واحة كاملة",
+   "map": null,
+   "page": "https://jawf.naifalduraywish.com/old-dumat.html",
+   "note": "دخل في مشروع تسييج وصيانة سنة 2018، ولم نجد ساعات زيارة."
+  },
+  {
+   "id": "ithra",
+   "name": "قصر إثرة",
+   "area": "غرب قرية إثرة، شرق كاف، القريات",
+   "about": "هلال فوق الباب",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%A5%D8%AB%D8%B1%D8%A9%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A7%D8%AA",
+   "page": "https://jawf.naifalduraywish.com/kaf-palace.html",
+   "note": "موقع أثري على طرف القرية، ولم نجد ساعات زيارة."
+  },
+  {
+   "id": "harrah",
+   "name": "حرة الحرة",
+   "area": "شرق وادي السرحان، القريات",
+   "about": "سواد بركان على مد النظر",
+   "map": null,
+   "page": "https://jawf.naifalduraywish.com/royal-reserve.html",
+   "note": "الدخول لبعض مناطقها بتصريح من هيئة تطوير محمية الملك سلمان، والموسم الشتوي فيه جولات وتخييم بالحجز (إعلان 26 يناير 2026)."
+  },
+  {
+   "id": "ayn-hawas",
+   "name": "قصر عين الحواس",
+   "area": "القريات",
+   "about": "سمّوه على عين ماء",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%B9%D9%8A%D9%86%20%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%B3%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A7%D8%AA",
+   "page": "https://jawf.naifalduraywish.com/kaf-palace.html",
+   "note": "لم نجد ما يؤكد فتحه من الداخل. اعتبره وقفة خارجية."
+  },
+  {
+   "id": "dhahrat-suwayr",
+   "name": "بر ظهرة صوير والمندسة",
+   "area": "شرق سكاكا",
+   "about": "وين يكشتون أهل الجوف",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B8%D9%87%D8%B1%D8%A9%20%D8%B5%D9%88%D9%8A%D8%B1%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/camping.html",
+   "note": "بر مفتوح والموسم شغال الحين، حسب تقرير صحيفة عاجل عن واس في 21 ديسمبر 2026. الربيع مرتبط بالمطر."
+  },
+  {
+   "id": "shuwayhitiyah",
+   "name": "الشويحطية",
+   "area": "نحو 45 كيلومترًا شمال سكاكا",
+   "about": "أدوات من قبل 1.3 مليون سنة",
+   "map": null,
+   "page": "https://jawf.naifalduraywish.com/camel-site.html",
+   "note": "موقع أثري في وادٍ، بدون مركز زوار نعرفه."
+  },
+  {
+   "id": "qadeer",
+   "name": "قصر القدير",
+   "area": "طرف قارا الغربي، نحو 10 كيلومترات جنوب سكاكا",
+   "about": "مبنى كتب تاريخه على حجره",
+   "map": null,
+   "page": "https://jawf.naifalduraywish.com/rajajil.html",
+   "note": "مسيّج منذ مشروع بدأ سنة 2019. لم نجد ساعات زيارة."
+  },
+  {
+   "id": "barns",
+   "name": "جبل برنس",
+   "area": "جهة قلعة زعبل، شمال غرب سكاكا",
+   "about": "نقوش أكثرها نساء",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D9%84%20%D8%A8%D8%B1%D9%86%D8%B3%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/camel-site.html",
+   "note": "موقع أثري مكشوف، ولم نجد عنه صفحة زيارة حديثة."
+  },
+  {
+   "id": "saidan",
+   "name": "مسجد السعيدان",
+   "area": "حي الرحيبين، دومة الجندل",
+   "about": "محكمة ومسجد ومجرى ماء",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D9%8A%D8%AF%D8%A7%D9%86%20%D8%AF%D9%88%D9%85%D8%A9%20%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%84",
+   "page": "https://jawf.naifalduraywish.com/old-dumat.html",
+   "note": "داخل في المرحلة الثانية من مشروع الأمير محمد بن سلمان للمساجد التاريخية. تقرير مارس 2026 تحدث عن أعمال الترميم، ولم نجد خبر افتتاحه."
+  },
+  {
+   "id": "souq-dumat",
+   "name": "مكان سوق دومة الجندل",
+   "area": "جنب حي الدرع، دومة الجندل",
+   "about": "موعده أول ربيع الأول",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%8A%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%20%D8%AF%D9%88%D9%85%D8%A9%20%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%84",
+   "page": "https://jawf.naifalduraywish.com/old-dumat.html",
+   "note": "ضمن المنطقة التاريخية، وما هو سوق شغال اليوم."
+  },
+  {
+   "id": "tawil",
+   "name": "مخيم الطويل",
+   "area": "حيث تلتقي جبال الطويل بالنفود، محمية الملك سلمان",
+   "about": "ليلة بين الجبل والرمل",
+   "map": null,
+   "page": "https://jawf.naifalduraywish.com/royal-reserve.html",
+   "note": "بالحجز المسبق. لم نتأكد أنه يعمل هذا الشتاء، والسعر من صفحة حجز روح السعودية قرأناها في 31 ديسمبر 2026 وليس عليها تاريخ."
+  },
+  {
+   "id": "sakaka-park",
+   "name": "متنزه سكاكا العام",
+   "area": "الحي الإداري غرب سكاكا",
+   "about": "مليون متر للعيال",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D9%86%D8%B2%D9%87%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85",
+   "page": "https://jawf.naifalduraywish.com/kids.html",
+   "note": "متنزه عام مفتوح، ذكرته صحيفة عاجل في 30 يونيو 2026."
+  },
+  {
+   "id": "qiyal",
+   "name": "قرية جبل قيال",
+   "area": "جبل قيال، نحو 12 كيلومترًا شمال غرب سكاكا",
+   "about": "قرية على طريق القوافل",
+   "map": null,
+   "page": "https://jawf.naifalduraywish.com/landmarks.html",
+   "note": "موقع أثري بعيد عن العمران، ولم نجد معلومات زيارة أو ساعات."
+  },
+  {
+   "id": "nawaf-park",
+   "name": "حديقة الأمير نواف بن عبدالعزيز",
+   "area": "طبرجل",
+   "about": "وقفة نص الطريق",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D9%86%D8%B2%D9%87%20%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%20%D9%86%D9%88%D8%A7%D9%81%20%D8%A8%D9%86%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%B7%D8%A8%D8%B1%D8%AC%D9%84",
+   "page": "https://jawf.naifalduraywish.com/busayta.html",
+   "note": "حديقة عامة مفتوحة. آخر مصدر عنها يعود لسنة 2021."
+  },
+  {
+   "id": "c-qasr-eishan",
+   "name": "قصر العيشان",
+   "area": "وسط سكاكا، بين النخيل",
+   "about": "قصر طين من 1268هـ (1852) رُمّم وفتح للزوار، والضيافة فيه قهوة سعودية ومقشوش يُخبز باليد. افطر، وبعدها لف على المجلس والفناء والغرف القديمة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D8%B9%D9%8A%D8%B4%D8%A7%D9%86%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "يستقبل الزوار خلال النهار حسب تقارير يناير 2026، والساعات ما نُشرت"
+  },
+  {
+   "id": "m-turathna",
+   "name": "ديوانية تراثنا",
+   "area": "طريق الملك سعود، دومة الجندل",
+   "about": "تبدأ من قبل الفجر، فهي فطور من ناوي يطلع البر أو يبدأ جولته بدري. الزوار يوصون بخبز الصاج والمقشوش بالجبن والزعتر والبيض، والسعر خفيف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D9%8A%D8%A9%20%D8%AA%D8%B1%D8%A7%D8%AB%D9%86%D8%A7%20%D8%AF%D9%88%D9%85%D8%A9%20%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%84",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "من الإثنين إلى الجمعة 4:30 فجرًا إلى 12 ثم 4:30 عصرًا إلى 10 مساءً، والسبت والأحد متصل، حسب دليل محدّث في أكتوبر 2026"
+  },
+  {
+   "id": "c-diwaniya",
+   "name": "الديوانية للقهوة العربية",
+   "area": "طريق القنيطرة، حي الفاروق، سكاكا",
+   "about": "قهوة عربية ومعها تمر، وخبز ومعجنات للفطور. خيار لمن تعب من الإسبريسو.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Diwaniya%20Arabic%20coffee%20Sakaka",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-ahl-aljouf",
+   "name": "مطاعم أهل الجوف",
+   "area": "طريق الملك فيصل، سكاكا",
+   "about": "إذا جماعتك ما تتفق على شي، قائمته تحلها: مندي ومظبي ومدفون ومضغوط وبرياني، ومعها حاشي وإيدامات وصواني. عنده قسم للولائم والمناسبات.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A7%D8%B9%D9%85%20%D8%A3%D9%87%D9%84%20%D8%A7%D9%84%D8%AC%D9%88%D9%81%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-turath-aljouf",
+   "name": "مطعم تراث الجوف",
+   "area": "وسط سكاكا قرب السوق",
+   "about": "جلسته بطابع تراثي وفيها أقسام للعوائل وكراسي للأطفال. اطلب الحاشي إذا ودك بغير الدجاج واللحم المعتاد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%AA%D8%B1%D8%A7%D8%AB%20%D8%A7%D9%84%D8%AC%D9%88%D9%81%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-mandi-alwatani",
+   "name": "مطعم مندي الوطني",
+   "area": "حي النزاهة، سكاكا",
+   "about": "مندي في حي النزاهة، يفتح من الظهر ويسهر إلى 1 الليل. يصلح غدا متأخر بعد لفة الآثار.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%85%D9%86%D8%AF%D9%8A%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "12 ظهرًا إلى 1 الليل، والجمعة من 1 ظهرًا، حسب صفحة محدثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-matbakh-alsafa",
+   "name": "مطعم ومطبخ الصفاء",
+   "area": "طريق الملك فهد، سكاكا",
+   "about": "مطعم ومطبخ معًا على الشارع الرئيسي، يفتح للغدا والعشا ويقبل الحجز. الدليل ما كتب قائمته، فاسأل عن طبخة اليوم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%88%D9%85%D8%B7%D8%A8%D8%AE%20%D8%A7%D9%84%D8%B5%D9%81%D8%A7%D8%A1%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "11:30 ظهرًا إلى 12 الليل حسب صفحة محدثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-eishan-food",
+   "name": "مطعم العيشان للأكلات التراثية",
+   "area": "مخطط الصناعية، سكاكا",
+   "about": "الدليل يصنفه للأكل التراثي ويذكر عنده الإيدامات والمشويات. لا تخلط بينه وبين قصر العيشان، فالعنوان المكتوب له في الصناعية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Al-Eishan%20for%20cultural%20food%20Sakaka",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-taaleel",
+   "name": "مجلس تعاليل",
+   "area": "سكاكا",
+   "about": "التعاليل عندنا سهرة السوالف، والمقهى أخذ اسمه منها. تلقاه في قائمتين لأماكن سكاكا، وما زال ظاهرًا في دليل محدث نوفمبر 2026.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D8%AA%D8%B9%D8%A7%D9%84%D9%8A%D9%84%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "m-ahl-aljouf",
+   "name": "مطاعم ومطابخ أهل الجوف",
+   "area": "طريق الملك عبدالعزيز، دومة الجندل",
+   "about": "مطبخ رز ودجاج ومشاوٍ يفتح من الصبح إلى آخر الليل، ويستقبل حجوزات. ومعه في القائمة محاشٍ وفتوش وتبولة، وإذا طلبته توصيل فاطلب بدري لأن زبونًا اشتكى من التأخير.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A7%D8%B9%D9%85%20%D9%88%D9%85%D8%B7%D8%A7%D8%A8%D8%AE%20%D8%A3%D9%87%D9%84%20%D8%A7%D9%84%D8%AC%D9%88%D9%81%20%D8%AF%D9%88%D9%85%D8%A9%20%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%84",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "يوميًا 9 صباحًا إلى 2 بعد نصف الليل حسب دليل محدّث في أغسطس 2026"
+  },
+  {
+   "id": "m-mandi-qurayyat",
+   "name": "مطعم القريات للمندي",
+   "area": "القريات",
+   "about": "مندي سريع تاخذه معك وتكمل طريقك، والزوار يمدحون هدوء المكان وسرعة الموظفين. مدخله يناسب الكرسي المتحرك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A7%D8%AA%20%D9%84%D9%84%D9%85%D9%86%D8%AF%D9%8A",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "11 صباحًا إلى 12 ليلًا، والجمعة من 1:15 ظهرًا، حسب دليل محدّث في سبتمبر 2026"
+  },
+  {
+   "id": "m-raydan",
+   "name": "مطعم جبل ريدان",
+   "area": "طريق الملك عبدالعزيز، القريات",
+   "about": "من أكثر مطاعم القريات تعليقًا في الدليل، والمندي هو الطبق اللي يصورونه الناس. فيه جلسات برا وركن ألعاب للصغار، لكن زبونًا قال إن رز الفحم يحتاج تحسين.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%AC%D8%A8%D9%84%20%D8%B1%D9%8A%D8%AF%D8%A7%D9%86%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A7%D8%AA",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "يوميًا 11:30 صباحًا إلى 1 بعد نصف الليل حسب دليل محدّث في نوفمبر 2026"
+  },
+  {
+   "id": "m-diretna",
+   "name": "ديوانية ديرتنا الشعبية",
+   "area": "شارع حدرج، طبرجل",
+   "about": "قهوة شعبية لسهرة طبرجل، تفتح العصر وتسهر معك إلى قبل الفجر. زوارها يذكرون حسن الضيافة وهدوء الجلسة، وسعرها ما يتعدى 20 ريالًا للشخص في الدليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D9%8A%D8%A9%20%D8%AF%D9%8A%D8%B1%D8%AA%D9%86%D8%A7%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9%20%D8%B7%D8%A8%D8%B1%D8%AC%D9%84",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "يوميًا 3 عصرًا إلى 4 فجرًا حسب دليل محدّث في أبريل 2026"
+  },
+  {
+   "id": "m-adn",
+   "name": "مطعم وشعبيات عدن",
+   "area": "طبرجل",
+   "about": "يفتح قبل الفجر، فتلحق فول الطاوة قبل ما تطلع لمزارع بسيطاء. وزوار الأشهر الأخيرة راضون عن أكله وخدمته.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%88%D8%B4%D8%B9%D8%A8%D9%8A%D8%A7%D8%AA%20%D8%B9%D8%AF%D9%86%20%D8%B7%D8%A8%D8%B1%D8%AC%D9%84",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "4:30 فجرًا إلى 12 ظهرًا ثم 6 إلى 11:15 مساءً، والجمعة يقفل الصباح عند 11، حسب دليل محدّث في سبتمبر 2026"
+  },
+  {
+   "id": "m-shrak",
+   "name": "مخبز الشراك",
+   "area": "طبرجل",
+   "about": "مخبز خبز تقليدي، واسمه الكامل في الدليل «مخبز الشراك شراكه يهبل». تعليقاته قليلة، وأحدثها يمدح الخبز.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AE%D8%A8%D8%B2%20%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%20%D8%B7%D8%A8%D8%B1%D8%AC%D9%84",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "يوميًا 8 صباحًا إلى 12 ليلًا حسب دليل محدّث في نوفمبر 2026"
+  },
+  {
+   "id": "c-alazraq",
+   "name": "مشاوي الأزرق",
+   "area": "مقابل صوامع الغلال، سكاكا",
+   "about": "الوصف اللي يدلك عليه سهل: قدام صوامع الغلال. محل مشاوٍ يتكرر اسمه في أكثر من دليل لسكاكا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B4%D8%A7%D9%88%D9%8A%20%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-shallal",
+   "name": "مطعم الشلال الشمالي",
+   "area": "طريق الملك عبدالعزيز، سكاكا",
+   "about": "مطبخ سوري يشتغل من الفطور إلى المشاوي والكباب، فتقدر تجيه الصبح أو العشا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%B4%D9%84%D8%A7%D9%84%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-jabal-amman",
+   "name": "مطعم جبل عمّان",
+   "area": "طريق الملك فهد، حي المحمدية، سكاكا",
+   "about": "اسمه أردني وشهرته في الدليل صحن الفطور. قريب من الجوف بلازا، نص كيلو تقريبًا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%AC%D8%A8%D9%84%20%D8%B9%D9%85%D8%A7%D9%86%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-mathaq-shamiya",
+   "name": "مذاق الشامية",
+   "area": "طريق الملك عبدالعزيز، سكاكا",
+   "about": "شاورما مشوية على الفحم، وهذا اللي يفرقه عن سيخ الغاز. لقمة سريعة وقت ما ودك تجلس لغدا كامل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%85%D8%B0%D8%A7%D9%82%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%8A%D8%A9%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-bayt-jawfi",
+   "name": "مطعم البيت الجوفي",
+   "area": "شارع رجاء المويشير، سكاكا",
+   "about": "لا يغرك الاسم، المذكور عنده شاورما ودجاج أكثر من الأكل الجوفي القديم. ينفعك آخر الليل لأنه ما يقفل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D8%AC%D9%88%D9%81%D9%8A%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "24 ساعة حسب صفحة محدثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-kozo",
+   "name": "مطعم كوزو",
+   "area": "طريق الملك خالد، عند دوار النافورة، سكاكا",
+   "about": "رز ولحم مدفون أو مضغوط من جهة، وملوخية ومسقعة وورق عنب من جهة ثانية. ختامها كنافة أو أم علي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%83%D9%88%D8%B2%D9%88%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-amas",
+   "name": "مطعم أماس",
+   "area": "طريق الملك خالد، حي المحمدية، سكاكا",
+   "about": "باستا وبيتزا ولازانيا، ومعها برياني ومشاوٍ بحرية في نفس القائمة. للأطفال قائمة لحالهم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A3%D9%85%D8%A7%D8%B3%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-qubba-hindiya",
+   "name": "مطعم القبة الهندية",
+   "area": "حي الإقليمي، سكاكا",
+   "about": "هندي وصيني، من السمبوسة إلى الشوربات الحارة وسمك سيشوان. فيه غرف خاصة للعوائل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%82%D8%A8%D8%A9%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A%D8%A9%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-serrure",
+   "name": "سيرور دي كوير",
+   "area": "شارع محمد الأحمد السديري، حي السليمانية، سكاكا",
+   "about": "مطعم فرنسي في سكاكا، وهذا لحاله معلومة. خله لعشا هادي أكثر من طلعة مع الصغار.",
+   "map": "https://www.google.com/maps/search/?api=1&query=SERRURE%20DE%20COEUR%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-elm",
+   "name": "مقهى إلم",
+   "area": "شارع فياض، سكاكا",
+   "about": "يفتح 6:30 الصبح، يعني قهوتك جاهزة قبل طريق الصحراء. عنده V60 وكورتادو، وكيكة عسل وتيراميسو، وجلسات برا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Elm%20Cafe%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "6:30 صباحًا إلى 2 الليل حسب صفحة محدثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-anjoy",
+   "name": "كافي أنجوي",
+   "area": "شارع السويلم، سكاكا",
+   "about": "كيكة التمر هنا أقرب شي لطعم المنطقة، ومعها قائمة شاهي طويلة. فيه جلسات خارجية ومدفأة، وتعرف قيمتها في شتاء سكاكا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A7%D9%81%D9%8A%20%D8%A3%D9%86%D8%AC%D9%88%D9%8A%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "24 ساعة حسب صفحة محدثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-namq",
+   "name": "نمق",
+   "area": "سكاكا",
+   "about": "كرواسون بالجبن وقهوة باردة، والجلوس داخل أو برا. ما يقفل، فهو محطة للواصل متأخر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%86%D9%85%D9%82%20Namq%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "24 ساعة حسب صفحة محدثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-zawya",
+   "name": "مقهى زاوية",
+   "area": "طريق الملك فهد، سكاكا",
+   "about": "توست فرنسي وكيكة شوكولاتة مع القهوة، على طريق الملك فهد. مفتوح طول اليوم والليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D8%B2%D8%A7%D9%88%D9%8A%D8%A9%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "24 ساعة حسب صفحة محدثة في أكتوبر 2026"
+  },
+  {
+   "id": "c-hatan-tuwair",
+   "name": "كافي هتان، فرع الطوير",
+   "area": "الطوير، طريق الملك خالد، سكاكا",
+   "about": "قهوة على الطريق جهة الطوير، سعرها ما يتعدى 20 ريالًا للشخص حسب الدليل. خذها سفري وكمّل مشوارك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A7%D9%81%D9%8A%20%D9%87%D8%AA%D8%A7%D9%86%20%D8%A7%D9%84%D8%B7%D9%88%D9%8A%D8%B1%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "24 ساعة حسب صفحة محدثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-aromatic",
+   "name": "أروماتيك للقهوة المختصة",
+   "area": "دوار طويق، سكاكا",
+   "about": "مقهى قهوة مختصة عند دوار طويق، حاضر في قائمتين للمدينة وفي دليل محدث نهاية 2026.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D8%B1%D9%88%D9%85%D8%A7%D8%AA%D9%8A%D9%83%20%D9%82%D9%87%D9%88%D8%A9%20%D9%85%D8%AE%D8%AA%D8%B5%D8%A9%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-koh",
+   "name": "كوه كافي",
+   "area": "طريق الملك عبدالعزيز، حي المحمدية، سكاكا",
+   "about": "إسبريسو وشاهي وحلا شوكولاتة، والعصر أهدى وقت له حسب الدليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D9%87%20%D9%83%D8%A7%D9%81%D9%8A%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-alsaad",
+   "name": "مخبز السعد",
+   "area": "شارع التسامح، سكاكا",
+   "about": "معروف بالخبز المصري، ويفتح 6 الصبح. خذ منه حار قبل فطورك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AE%D8%A8%D8%B2%20%D8%A7%D9%84%D8%B3%D8%B9%D8%AF%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "6 صباحًا إلى 11 مساءً حسب صفحة محدثة في أكتوبر 2026"
+  },
+  {
+   "id": "c-sarah",
+   "name": "مخابز سارة",
+   "area": "طريق الأمير سلطان بن عبدالعزيز، سكاكا",
+   "about": "الكرواسون هو اللي يذكره الناس عنده، وفوق 200 شخص قيّموا المخبز على الخريطة. الساعات ما نشرها الدليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AE%D8%A7%D8%A8%D8%B2%20%D8%B3%D8%A7%D8%B1%D8%A9%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-toset",
+   "name": "تو سِت",
+   "area": "سكاكا",
+   "about": "مخبز حديث يفتح من 7 الصبح، والسعر بين 20 و40 ريالًا للشخص حسب الدليل. فيه توصيل وسفري.",
+   "map": "https://www.google.com/maps/search/?api=1&query=TO%20SET%20Bakery%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "7 صباحًا إلى 10 مساءً، والثلاثاء إلى 9، حسب صفحة محدثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-souq-tomor",
+   "name": "سوق التمور في السوق المركزي",
+   "area": "السوق المركزي، سكاكا",
+   "about": "موسمه نهاية الصيف: في سبتمبر 2026 أقيم فيه سوق مجاني للتمور بأكثر من 30 عارضًا. اسأل عن حلوة الجوف، تمرة المنطقة، وكانت حاضرة في مهرجان الرطب بالمدينة الشهر نفسه.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "موسمي، ونسخة 2026 كانت في سبتمبر"
+  },
+  {
+   "id": "c-souq-zaytun",
+   "name": "سوق مهرجان الزيتون",
+   "area": "مركز الأمير عبدالإله الحضاري، سكاكا",
+   "about": "زيت بكر ممتاز ومخللات وصابون زيتون. نسخة 2026 كانت 10 أيام وانتهت 17 يناير، وفيها عروض شعبية مثل الدحة والسامري.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%A5%D9%84%D9%87%20%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D9%8A%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "موسمي كل سنة، ونسخة 2026 كانت في يناير، وتأكد من موعد نسخة 2027"
+  },
+  {
+   "id": "c-park-sakaka",
+   "name": "مقاهي متنزه سكاكا العام",
+   "area": "الحي الإداري، جنب مركز الملك عبدالله الثقافي، سكاكا",
+   "about": "مليون متر مربع تقريبًا فيها مقاهٍ ومطاعم وألعاب ومظلات ومسارات مشي. تعشّوا والعيال قدامكم يلعبون.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D9%86%D8%B2%D9%87%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "c-dydhan-trucks",
+   "name": "عربات حديقة الديدحان",
+   "area": "حديقة الديدحان، سكاكا",
+   "about": "الأكل هنا من العربات: خفايف وأنت ماشي حول النافورة. ألعاب الصغار في نفس الحديقة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D8%AF%D9%8A%D9%82%D8%A9%20%D8%A7%D9%84%D8%AF%D9%8A%D8%AF%D8%AD%D8%A7%D9%86%20%D8%B3%D9%83%D8%A7%D9%83%D8%A7",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "ما لقينا دوامًا منشورًا، فاتصل قبل ما تروح."
+  },
+  {
+   "id": "m-barista",
+   "name": "باريستا كافيه القريات",
+   "area": "حي المطار، القريات",
+   "about": "قهوة مختصة ما تقفل، فتنفع المسافر اللي يمر القريات في أي وقت. هو معروف بالفلات وايت والإسبريسو وسعره معقول.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3%D8%AA%D8%A7%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A7%D8%AA",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "24 ساعة يوميًا حسب دليل 2026"
+  },
+  {
+   "id": "m-marrakech",
+   "name": "مقهى غصن مراكش",
+   "area": "حي المطار، القريات",
+   "about": "شاي مغربي في طرف الشمال: المكان على الطابع المغربي وفيه قسم للعوائل وجلسات برا مظللة. تعال وقت الغروب، واطلب معه كيكة التمر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D8%BA%D8%B5%D9%86%20%D9%85%D8%B1%D8%A7%D9%83%D8%B4%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A7%D8%AA",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "يوميًا 8 صباحًا إلى 3 بعد نصف الليل حسب دليل 2026"
+  },
+  {
+   "id": "m-rayhana",
+   "name": "ريحانة كافيه",
+   "area": "حديقة الشرطة، دومة الجندل",
+   "about": "قهوة داخل حديقة، بجلسات برا وجو هادي، وواحد من زوارها يقول إنها معروفة بكيكة العسل. تفتح من 7 الصبح، فخلها أول محطة قبل قلعة مارد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D9%8A%D8%AD%D8%A7%D9%86%D8%A9%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%AF%D9%88%D9%85%D8%A9%20%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%84",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "7 صباحًا إلى 2 بعد نصف الليل، والجمعة من 1 ظهرًا، حسب دليل محدّث في نوفمبر 2026"
+  },
+  {
+   "id": "m-shaghaf",
+   "name": "كوفي شغف",
+   "area": "طريق الأمير سلطان بن عبدالعزيز، دومة الجندل",
+   "about": "من بدري الصبح وهو شغال: قهوة ووافل، والزوار يمدحون الجو والموظفين. وعنده طلب خارجي وتوصيل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D9%81%D9%8A%20%D8%B4%D8%BA%D9%81%20%D8%AF%D9%88%D9%85%D8%A9%20%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%84",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "6 صباحًا إلى 2 بعد نصف الليل، والجمعة 1 ظهرًا إلى 3، حسب دليل محدّث في أكتوبر 2026"
+  },
+  {
+   "id": "m-dates-fest",
+   "name": "سوق مهرجان تمور الجوف",
+   "area": "مدينة المعارض، دومة الجندل",
+   "about": "تشتري التمر من المنتج نفسه، وتمرة حلوة الجوف من أكثر ما ينطلب على المنصات. وفي نسخة فبراير 2026 شاركت 40 أسرة منتجة بدبس التمر والمعمول والأكل الشعبي والحرف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D8%B6%20%D8%AF%D9%88%D9%85%D8%A9%20%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%84",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "موسمي. النسخة 12 كانت شغالة أول فبراير 2026، وموعد الجاية ما أعلنته المصادر اللي فتحناها"
+  },
+  {
+   "id": "m-mashwiyat-amman",
+   "name": "مطاعم مشويات عمان",
+   "area": "شارع أبو بكر الصديق، القريات",
+   "about": "مشاوٍ على اسم عمان، تفتح من الظهر وتكمل إلى ما بعد نصف الليل. فيه حجز وتوصيل وطلب خارجي، ومدخله يناسب الكرسي المتحرك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B4%D9%88%D9%8A%D8%A7%D8%AA%20%D8%B9%D9%85%D8%A7%D9%86%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A7%D8%AA",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "يوميًا 12 ظهرًا إلى 2 بعد نصف الليل حسب دليل محدّث في نوفمبر 2026"
+  },
+  {
+   "id": "m-mukhtar",
+   "name": "كنافة المختار",
+   "area": "شارع عمر بن عبدالعزيز، حي المطار، القريات",
+   "about": "محل كنافة في حي المطار، وسعره ما يتعدى 20 ريالًا للشخص في الدليل. يفتح بعد الظهر، فخله حلا العشاء، وزواره يمدحون سرعة الخدمة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%86%D8%A7%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%A7%D8%B1%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A7%D8%AA",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "يوميًا 2 ظهرًا إلى 2 بعد نصف الليل حسب دليل محدّث في نوفمبر 2026"
+  },
+  {
+   "id": "m-salt-fest",
+   "name": "سوق مهرجان قريات الملح",
+   "area": "المركز الحضاري، القريات",
+   "about": "مهرجان عن ملح القريات زاره في أول نسخة أكثر من 60 ألفًا، وفيه سوق للتراث والحرف شارك فيه 60 عارضًا مع أكل الأسر المنتجة. وبجنبه بوليفارد مطاعم ومقاهٍ.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D9%8A%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A7%D8%AA",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "موسمي، 10 أيام. نسخته الأولى انتهت 9 نوفمبر 2025، وما لقينا إعلانًا عن الثانية"
+  },
+  {
+   "id": "m-mansaf-cup",
+   "name": "كوب المنسف",
+   "area": "طبرجل",
+   "about": "منسف في كوب على اسمه، تاخذه وتمشي بأقل من 20 ريالًا للشخص. والزوار يذكرون الكبة كذلك، وآراؤهم في الأكل متفاوتة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D8%A8%20%D8%A7%D9%84%D9%85%D9%86%D8%B3%D9%81%20%D8%B7%D8%A8%D8%B1%D8%AC%D9%84",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "يوميًا 4:30 عصرًا إلى 3 بعد نصف الليل حسب دليل محدّث في سبتمبر 2026"
+  },
+  {
+   "id": "m-fruit-fest",
+   "name": "سوق مهرجان الفاكهة بطبرجل",
+   "area": "متنزه الأمير نواف بن عبدالعزيز، طبرجل",
+   "about": "عنب وتين وخوخ ورمان وفراولة من 30 مزارعًا، ومعهم 20 أسرة منتجة في نسخة أغسطس 2025. وحولهم عربات أكل وحرف ومسرح للأطفال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D9%86%D8%B2%D9%87%20%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%20%D9%86%D9%88%D8%A7%D9%81%20%D8%A8%D9%86%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%B7%D8%A8%D8%B1%D8%AC%D9%84",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "موسمي في الصيف. النسخة الرابعة كانت من 10 إلى 13 أغسطس 2025، وما لقينا خبرًا عن نسخة 2026"
+  },
+  {
+   "id": "m-bella",
+   "name": "بيلا كافيه Bella Cafe",
+   "area": "طريق الملك عبدالعزيز، دومة الجندل",
+   "about": "التوست الفرنسي هو أكثر ما ينذكر في تعليقات زواره، ومعه تيراميسو وآيسكريم. جلسته مريحة، والآراء في الخدمة مختلفة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Bella%20Cafe%20%D8%AF%D9%88%D9%85%D8%A9%20%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%84",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "7 صباحًا إلى 1 بعد نصف الليل، والجمعة من 1 ظهرًا، حسب دليل محدّث في نوفمبر 2026"
+  },
+  {
+   "id": "m-honey-fest",
+   "name": "مهرجان العسل بدومة الجندل",
+   "area": "مدينة المعارض، دومة الجندل",
+   "about": "اسأل عن عسل القرع، فالجوف هي اللي تنتجه حسب واس. جمعية النحالين جمعت 20 نحالًا في نسخة يناير 2026، ومعه عسل الكين والشفلح والقيصوم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D8%B6%20%D8%AF%D9%88%D9%85%D8%A9%20%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%84",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "موسمي، 5 أيام. آخر نسخة عرفناها بدأت 15 يناير 2026"
+  },
+  {
+   "id": "m-zalma",
+   "name": "مطعم زلمة",
+   "area": "شارع الأربعين، القريات",
+   "about": "المنسف هو اللي يمدحونه الناس فيه، وأغلب من كتب عنه دفع أقل من 20 ريالًا. عنده طلب خارجي وتوصيل إذا تبي تاكل في سكنك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B2%D9%84%D9%85%D8%A9%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A7%D8%AA",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "يوميًا 11:30 صباحًا إلى 2 بعد نصف الليل حسب دليل محدّث في نوفمبر 2026"
+  },
+  {
+   "id": "m-manaqish",
+   "name": "مناقيش شامية للمعجنات",
+   "area": "طريق عمر بن الخطاب، القريات",
+   "about": "فطور شامي من الفرن: مناقيش وفطاير وجبن، وأسعاره خفيفة وتعليقاته حديثة. له فرع ثانٍ في القريات، والأعلى تقييمًا هو هذا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%86%D8%A7%D9%82%D9%8A%D8%B4%20%D8%B4%D8%A7%D9%85%D9%8A%D8%A9%20%D9%84%D9%84%D9%85%D8%B9%D8%AC%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A7%D8%AA",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "7:30 صباحًا إلى 2 بعد نصف الليل، والجمعة والسبت من 1 ظهرًا، حسب دليل محدّث في نوفمبر 2026"
+  },
+  {
+   "id": "m-bloudana",
+   "name": "حلويات بلودانه",
+   "area": "شارع طارق بن زياد، القريات",
+   "about": "البقلاوة هي اللي تتكرر في كلام زواره، والدليل يحطه أول محلات الحلا في القريات. خذ منه علبة هدية وأنت راجع.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA%20%D8%A8%D9%84%D9%88%D8%AF%D8%A7%D9%86%D9%87%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A7%D8%AA",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "9 صباحًا إلى 11:30 مساءً، والجمعة من 2 ظهرًا، حسب دليل محدّث في نوفمبر 2026"
+  },
+  {
+   "id": "m-aryaf",
+   "name": "مخابز أرياف الآلية",
+   "area": "القريات",
+   "about": "مخبز ما يقفل، ينفعك إذا وصلت القريات متأخر أو طلعت منها قبل الفجر. فطاير ومعجنات وكيك بأقل من 20 ريالًا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AE%D8%A7%D8%A8%D8%B2%20%D8%A3%D8%B1%D9%8A%D8%A7%D9%81%20%D8%A7%D9%84%D8%A7%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A7%D8%AA",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "24 ساعة يوميًا حسب دليل محدّث في نوفمبر 2026"
+  },
+  {
+   "id": "m-raa-qurayyat",
+   "name": "راء كوفي بالقريات",
+   "area": "طريق المدينة المنورة، القريات",
+   "about": "قهوة مع براونيز وكيك وبودينق، وتفتح من 6 الصبح. الموقف عندها صعب شوي على كلام أحد الزوار.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%A7%D8%A1%20%D9%83%D9%88%D9%81%D9%8A%20%D8%A8%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A7%D8%AA",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "6 صباحًا إلى 3 بعد نصف الليل، والجمعة من 1 ظهرًا، حسب دليل محدّث في أكتوبر 2026"
+  },
+  {
+   "id": "m-khaima-shamiya",
+   "name": "مطعم الخيمة الشامية",
+   "area": "الحديثة، القريات",
+   "about": "غداء الطريق في الحديثة، دجاج ورز ومواقف كثيرة قدام الباب. زواره يمدحون الموظفين، وواحد منهم يقول المكان يحتاج تكييف، فاحسب حسابك في الصيف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "12 ظهرًا إلى 12 ليلًا، والأحد إلى 4 فجرًا، حسب دليل محدّث في نوفمبر 2026"
+  },
+  {
+   "id": "m-wahat-sham",
+   "name": "مطاعم واحة الشام",
+   "area": "الحديثة، القريات",
+   "about": "أول مطاعم الحديثة في ترتيب الدليل، وما يقفل ليل ولا نهار. فيه جلسات برا وكراسي للأطفال، ومن الفطور إلى العشاء.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A7%D8%B9%D9%85%20%D9%88%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "24 ساعة يوميًا حسب دليل محدّث في نوفمبر 2026"
+  },
+  {
+   "id": "m-raa-tabarjal",
+   "name": "كوفي راء",
+   "area": "شارع القاهرة، طبرجل",
+   "about": "قهوة باردة وحلا في جلسة هادية، والتقييم في قوقل 4.6 من 133 مراجعة. عندهم مواقف وتوصيل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D9%81%D9%8A%20%D8%B1%D8%A7%D8%A1%20%D8%B7%D8%A8%D8%B1%D8%AC%D9%84",
+   "page": "https://jawf.naifalduraywish.com/eat.html",
+   "note": "6 صباحًا إلى 3 بعد نصف الليل، والجمعة من 1 ظهرًا، حسب دليل محدّث في أكتوبر 2026"
+  }
+ ]
+}

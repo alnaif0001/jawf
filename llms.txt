@@ -1,0 +1,59 @@
+# أشياء لا تعرفها عن الجوف
+
+> دليل مستقل عن الجوف في السعودية: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ المكان.
+
+- الإعداد: نايف الدريويش (Naif Alduraywish)
+- اللغة: العربية
+- دليل مستقل، لا يمثّل أي جهة رسمية
+- آخر مراجعة: 2026-12-31
+- بيانات الأماكن بصيغة JSON: https://jawf.naifalduraywish.com/places.json
+- عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
+
+## أسئلة وأجوبتها
+- [الجوف في يوم أو يومين أو ثلاثة](https://jawf.naifalduraywish.com/itinerary.html): دومة الصبح، وسكاكا بعد الظهر، والقريات لها يومها.
+- [الأوقات والأسعار في الجوف](https://jawf.naifalduraywish.com/hours-prices.html): جنب كل وقت من كتبه، وجنب الناقص أنه ناقص.
+- [كيف توصل الجوف؟](https://jawf.naifalduraywish.com/getting-there.html): المنطقة أوسع مما تبان في الخريطة.
+- [أفضل وقت لزيارة الجوف](https://jawf.naifalduraywish.com/best-time.html): صحراء يتجمد ماؤها في يناير، ويقلي حرها في أغسطس.
+- [الجوف مع العيال](https://jawf.naifalduraywish.com/kids.html): قلعة وحدة في اليوم تكفيهم، والباقي لعب.
+- [فطور الجوف](https://jawf.naifalduraywish.com/breakfast.html): خبز رقيق وسمن وقهوة، والبرد برا.
+- [أكلات الجوف الشعبية](https://jawf.naifalduraywish.com/traditional-food.html): حب بري وتمر وسمن، وهذا نصف المطبخ.
+- [مطاعم الجوف](https://jawf.naifalduraywish.com/restaurants.html): في سكاكا رز ومندي، وفي القريات تبدأ ريحة الشام.
+- [كافيهات سكاكا ودومة الجندل والقريات](https://jawf.naifalduraywish.com/cafes.html): من قهوة على الجمر إلى V60 الساعة 3 الليل.
+- [زيت زيتون الجوف](https://jawf.naifalduraywish.com/olive-oil.html): اسأل عن رقم الحموضة قبل السعر.
+- [وش تشتري من الجوف](https://jawf.naifalduraywish.com/what-to-buy.html): أغلبها يؤكل، والباقي يدفّي.
+- [ليش سميت الجوف ودومة الجندل؟](https://jawf.naifalduraywish.com/why-jawf.html): الأرض نفسها تشرح الاسم.
+
+## معالم
+- [قلعة مارد في دومة الجندل](https://jawf.naifalduraywish.com/marid-castle.html): حجر تحت، وطين فوق، وملكة رجعت من عند بابها.
+- [مسجد عمر وحي الدرع في دومة الجندل](https://jawf.naifalduraywish.com/old-dumat.html): كل المسافة بين المسجد والحي والقلعة خطوات.
+- [بحيرة دومة الجندل اليوم](https://jawf.naifalduraywish.com/dumat-lake.html): ماء واقف في أرض ما يجيها 50 ملم مطر.
+- [أعمدة الرجاجيل في سكاكا](https://jawf.naifalduraywish.com/rajajil.html): من بعيد تحسبهم رجالًا واقفين.
+- [قلعة زعبل وبئر سيسرا في سكاكا](https://jawf.naifalduraywish.com/zaabal-castle.html): قلعة بلا بئر، وتحتها أشهر بئر في الجوف.
+- [موقع الجمل في سكاكا](https://jawf.naifalduraywish.com/camel-site.html): جمال بحجمها الحقيقي، نُحتت بحجر على حجر.
+- [قصر كاف وقلعة الصعيدي في القريات](https://jawf.naifalduraywish.com/kaf-palace.html): قصر من طين، وفوقه حصن من حجر أسود.
+- [ملح القريات](https://jawf.naifalduraywish.com/qurayyat-salt.html): مد ملح يرجع لك بمد ونصف قمح.
+- [محمية الملك سلمان في الجوف](https://jawf.naifalduraywish.com/royal-reserve.html): حجر أسود على مد النظر، وفي بطون أوديته حياة.
+- [بسيطاء وطبرجل](https://jawf.naifalduraywish.com/busayta.html): سهل بلا جبل ولا صخرة، ومن الفضاء كله دوائر.
+- [كشتات الجوف](https://jawf.naifalduraywish.com/camping.html): إذا قالوا «طالعين البر» في سكاكا فهذا البر.
+
+## فصول الدليل
+- [الرئيسية](https://jawf.naifalduraywish.com/): البداية والخريطة والمواسم
+- [أسئلة عن الجوف](https://jawf.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
+- [معالم الجوف](https://jawf.naifalduraywish.com/landmarks.html): 33 معلمًا وحال كل واحد
+- [قبل ما تجي](https://jawf.naifalduraywish.com/before.html): 13 نقطة قبل الزيارة
+- [وين تاكل وتتقهوى](https://jawf.naifalduraywish.com/eat.html): 58 مكانًا للأكل والقهوة
+- [سفرة الجوف](https://jawf.naifalduraywish.com/food.html): 18 صنفًا ومتى تؤكل
+- [الأرض والحجر](https://jawf.naifalduraywish.com/history.html): الصخر والماء والأسوار
+- [الزرع والبر](https://jawf.naifalduraywish.com/nature.html): 12 حكاية من البر
+- [الجديد والفعاليات](https://jawf.naifalduraywish.com/new.html): وش شغال ووش ما أُعلن
+- [الجوف بالأرقام](https://jawf.naifalduraywish.com/numbers.html): 12 رقمًا بمصادرها
+- [الصنعة والعادات](https://jawf.naifalduraywish.com/people.html): السدو والدحة والكلمات
+- [وش تاخذ معك](https://jawf.naifalduraywish.com/products.html): 18 منتجًا ووين تلقاها
+- [المسارات](https://jawf.naifalduraywish.com/routes.html): خمس جولات جاهزة
+- [أشياء لا تعرفها](https://jawf.naifalduraywish.com/secrets.html): 25 معلومة قصيرة
+- [المجتمع](https://jawf.naifalduraywish.com/society.html): الكتب والكرة والطاقة
+- [الحكاية](https://jawf.naifalduraywish.com/story.html): 25 محطة بمصادرها
+- [الجولة](https://jawf.naifalduraywish.com/tour.html): مجسم الأرض من فوق
+- [رحلتك](https://jawf.naifalduraywish.com/trip.html): خطة على مقاسك
+- [من الغصن للتنكة](https://jawf.naifalduraywish.com/zayt.html): حكاية الزيت في 10 خطوات
+- [عن الدليل](https://jawf.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور
